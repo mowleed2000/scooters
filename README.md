@@ -1,6 +1,8 @@
 # My Scooters and Motorcycles — Putney preview
 
-Unpublished design preview for the Putney dealer at 2 Chelverton Road, London SW15 1RH. It is a static site. It is not the business’s live website, the contact form does not send anything, and the page is marked `noindex`.
+Unpublished design preview for the dealer at 2 Chelverton Road, London SW15 1RH. Static files only. The contact form does not send anything. The page is marked `noindex`.
+
+The owner’s permission is required before this site, or any of the photographs below, is published or used in advertising.
 
 ## Preview locally
 
@@ -10,37 +12,44 @@ python3 -m http.server 8765
 
 Open http://127.0.0.1:8765/
 
-## What is on the page
+## Real photographs used
 
-Hero with call, booking and directions; services; workshop story; brands; stock-photo gallery; review excerpts; opening hours with a London-time open/closed line; OpenStreetMap; a front-end-only booking form; MotorcycleDealer / AutoRepair JSON-LD.
+These show the business. Google’s place panel (December 2026) listed 221 photos; only 10 could be opened without signing in. Five of those ten are generic bike pictures and are not on the page. Street View of 2 Chelverton Road, dated May 2025, is blocked by a bus and does not show the chequered arch, so it is not used as a shop photograph.
 
-## Photographs
+| File | What it shows | Where on the page | Source |
+| --- | --- | --- | --- |
+| `images/exterior-arch.jpg` | Brick railway arch, black-and-white chequered entrance, grey palisade gate, scooter in front, MSAM board. Neighbouring signs read Arch 31–33. | Hero | Google Business photo, viewer label February 2021. Same frame is also on msamlondon.co.uk as `2021-02-09.webp`. URL: `https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Tqojt9oP7YOCfKQNSaJG18Z1toekGsFeD9yBM-VD2-tPnVIvBWOxggd1g3BzTd15UaElgDAY1TiYUrKZa0olWbO9e-iK7powpjNYHPsTYZHdIMA5YBCn8kkscViqjB9VE4CuMq=w1200` |
+| `images/showroom-horwin.jpg` | Showroom under the arch, Horwin scooters, clothing, open door to the yard, “My Scooters” on the back wall. | Showroom | Google Business photo. URL: `https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SteQ-RmTUVxQ__L5ACLXG_iL7bKD4-mRW8scxRyBQH7RH0pr993nqIUlBeafwUqsP6JwABGByjuuFLLV4mMaXLVRhcwXgowNXIJO9j7ODVAA8FbbJAA554YdpOuNfqZzzwDnkP=w1200` |
+| `images/showroom-vespas.jpg` | Black, blue and teal Vespas and a silver scooter on the metal floor. | Gallery | Google Business photo. URL: `https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TsGI86vmNYFynpJZiEbyvkuT3tn-Cy9c7X7x25xd-lVQAtYXhou2MsS8otDXDKqJQO6vlwohB2I5c-ywwQwEc3ognzXx_srkgFX8X014XhgOUCIPIp8L5SFiIVY0hyPthHRUR8Ew=w1200` |
+| `images/parts-wall.jpg` | Vespa and Honda scooter, gloves, locks and a Shad top box. | Gallery | Google Business photo, captioned on the profile “Welcome to My Scooters and Motorcycles!”. URL: `https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TATnXbdg_ifq8kEf9xvUzLg59fGpeV2DywaB_j7ZyQWLWarOqh1uRx4chbCgcAM7959i-WofJ8iKClm1GwDeigS0oA4sM5fHjOj-CcdjPLkF4LJvEa6mLO8PkFwFJmgm2C-gEL=w1200` |
+| `images/workshop-ramp.jpg` | Scooter on the workshop ramp, red tool chests, arched ceiling. | Services | https://myscootersandmotorcycles.com/wp-content/uploads/2015/10/IMG_0826-scaled.jpg |
+| `images/workshop-lift.jpg` | Motorcycle on the lift (plate LF15 SZU) beside the tool chests. | Workshop / about | https://myscootersandmotorcycles.com/wp-content/uploads/2015/10/IMG_0827-scaled.jpg |
+| `images/dragan.jpg` | Dragan Lalovic in the shop. | About | https://myscootersandmotorcycles.com/wp-content/uploads/2015/10/LALE-FINAL.jpg |
+| `images/danijel.jpg` | Danijel Iglesias in the workshop. | About | https://myscootersandmotorcycles.com/wp-content/uploads/2015/10/danijel.jpg |
+| `images/map.png` | Street map centred on 2 Chelverton Road. Not a photograph of the shop. | Visit | OpenStreetMap tiles, © OpenStreetMap contributors |
 
-No reusable photo of the Chelverton Road premises was found. Every image is royalty-free stock, not the shop and not its bikes.
+## Google photos that were not used
 
-| File | Source |
-| --- | --- |
-| `images/hero.jpg` | [Unsplash 1568772585407](https://unsplash.com/photos/1568772585407) |
-| `images/electric.jpg` | [Unsplash 1558981403](https://unsplash.com/photos/1558981403) |
-| `images/vespa.jpg` | [Pexels 159192](https://www.pexels.com/photo/159192/) |
-| `images/vespa-wall.jpg` | [Pexels 1045535](https://www.pexels.com/photo/1045535/) |
-| `images/workshop.jpg` | [Pexels 37513579](https://www.pexels.com/photo/senior-mechanic-working-in-indonesian-workshop-37513579/), kevin yung |
-| `images/wheel.jpg` | [Pexels 32208775](https://www.pexels.com/photo/technician-repairing-electric-scooter-tire-in-workshop-32208775/), Bulat843 |
-| `images/bench.jpg` | [Pexels 18652019](https://www.pexels.com/photo/mechanic-squatting-and-working-in-black-and-white-18652019/), Q. Hưng Phạm |
-| `images/map.png` | OpenStreetMap tiles around 51.46252, -0.21686. © OpenStreetMap contributors |
+Seen on the profile, then left off because they do not show this premises:
 
-## Facts used, and where they came from
+- Hands on a chain and sprocket (studio lighting).
+- A cruiser motorcycle at sunset.
+- A Horwin CR6 parked outside a house with a blue door.
+- A white scooter on a plain studio background.
+- Gloved hands on an engine.
+- An older Peugeot showroom with no MSAM marking in the frame.
 
-Checked December 2026. Where sources disagree, the page says so.
+Their websites also host manufacturer lifestyle pictures (Horwin, Caofen, Artisan, Lambretta). Those are not photographs of this workshop and are not used.
 
-- **Current address:** 2 Chelverton Road, Putney, London SW15 1RH. [Autotrader](https://www.autotrader.co.uk/dealers/surrey/putney/my-scooters-and-motorcycles-10035370), [CitySpy](https://cityspy.network/place/my-scooters-and-motorcycles-london) (checked October 2026), [OpenStreetMap / Nominatim](https://www.openstreetmap.org/?mlat=51.4625227&mlon=-0.2168614#map=18/51.4625227/-0.2168614) (building at 51.4625227, -0.2168614).
-- **Earlier address, still on the business’s own sites:** 347 New King’s Road, Fulham, SW6 4RJ. [myscootersandmotorcycles.com](https://myscootersandmotorcycles.com/), [msamlondon.co.uk](https://www.msamlondon.co.uk/). Arch 30, railway arches, appears on older directory text and an indexed Autotrader address for the same dealer id.
-- **Phone:** 020 7384 9534 on both of the business’s sites. Autotrader also lists 020 8115 7952 and 07537 123613.
-- **Email:** hello@msamlondon.co.uk on MSAM London; dlalovic@btinternet.com on the older contact page.
-- **Hours used on this page:** Monday–Friday 9:00–18:00, Saturday 9:00–13:00, Sunday closed. Agreed by the Autotrader Putney page, CitySpy, the hours table on the servicing page, and Ride It Ready. The older site header still says Monday–Saturday 8:00–18:00, which conflicts with that table. A Monday evening visit therefore shows “opens Tuesday at 9:00”.
-- **Rating:** public place listings report 4.8 from 122 reviews. The business’s site still says 4.9. A live Google review page was not opened. The brief for this preview said 123 reviews.
-- **Services and brands:** taken from the servicing, about and home pages, the MSAM London site, and the retailer’s Autotrader profile. Cafe, rental, training and storage appear on one directory-style page and are not repeated here, because they are not confirmed on the business’s own pages.
-- **People:** Dragan Lalovic, owner, and Danijel Iglesias, mechanic, named on the about page.
-- **Reviews quoted:** short excerpts from [ReviewEuro](https://gb.revieweuro.com/england/my-scooters-and-motorcycles-5696667) (Bertie, Callum, Jacob) and a Google review republished on msamlondon.co.uk (Tony Murphy). Some published reviews are critical of price or of a repair.
+## Products
 
-Existing web presence: two live sites above, an Autotrader dealer page, and an Instagram-feed plugin on the WordPress site. A 2022 directory said Facebook and Instagram were connected. No specific Facebook or Instagram profile URL was found. No Companies House record was matched to the trading name in the search results checked.
+The Google listing has Overview, Reviews and About. There is no Products, Menu or Services tab, and no priced items. The About tab only says “Wheelchair accessible entrance”. An owner post on Overview describes same-day scooter and motorcycle service and names Aprilia, Piaggio and Vespa. Because Google does not list concrete products, this page does not invent a catalogue. Models named on myscootersandmotorcycles.com and msamlondon.co.uk are mentioned as dealerships only, without the conflicting prices those pages publish.
+
+## Facts
+
+Checked December 2026.
+
+- Address on the Google panel: 2 Chelverton Road, London SW15 1RH. Pin 51.4624634, -0.2168587. Phone 020 7384 9534. Website msamlondon.co.uk.
+- Door hours: Monday–Friday 9:00–18:00, Saturday 9:00–13:00, Sunday closed. Google also shows an online-service flag as open 24 hours; the page treats that as separate from the door.
+- Rating on that panel: 4.8 from 123 reviews.
+- The business websites still print 347 New King’s Road, Fulham. The February 2021 arch photograph shows neighbouring units numbered 31–33, which fits that earlier railway-arch address. The same photograph is what Google currently shows for the Putney listing.
